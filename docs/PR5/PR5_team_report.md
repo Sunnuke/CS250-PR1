@@ -33,11 +33,19 @@ attempt so that I can see what I missed and practice those signs.
 
 **PR4 feature issue**  
 [#115 — Review previous quiz answers from Quiz History](https://github.com/Sunnuke/CS250-PR1/issues/115)
-
 ## 2. Top Risks
 
-[After the team sorts the register, list the top three risks. Give the
-ID and exposure for each, and explain why it ranks among the highest.]
+Draft ranking based on the two risks entered so far.
+
+1. **R1 — Answers appear under the wrong attempt (1.00 day exposure).**
+   This ranks high because learners could see answers from a different
+   quiz and practice the wrong signs.
+
+2. **R2 — Answer storage and review use different formats (0.60 day exposure).**
+   This ranks high because teammates could have to redo work before the
+   review screen can display saved answers.
+
+3. **Pending team review.** Add the third risk after the team sorts the full register by exposure.
 
 ## 3. Change Control
 
@@ -50,11 +58,8 @@ issue and update the risk register.
 ## 4. Board Snapshot
 
 ![PR5 GitHub project board](screenshots/board.png)
-
 ## 5. Build Plan
 
-| Work to finish by Dec. 10 | Owner |
-| --- | --- |
 | Work to finish by Dec. 10 | Owner |
 | --- | --- |
 | Save selected answers with each completed attempt | TBD |

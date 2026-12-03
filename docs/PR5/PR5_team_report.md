@@ -37,15 +37,14 @@ attempt so that I can see what I missed and practice those signs.
 
 Draft ranking based on the two risks entered so far.
 
-1. **R1 — Answers appear under the wrong attempt (1.00 day exposure).**
-   This ranks high because learners could see answers from a different
-   quiz and practice the wrong signs.
+1. **R3 — Quiz storage could store in wrong order due to randomization order current code (2.00 day exposure).**
+   This ranks highly because it may break the usage of one of our features.
 
-2. **R2 — Answer storage and review use different formats (0.60 day exposure).**
-   This ranks high because teammates could have to redo work before the
-   review screen can display saved answers.
+2. **R4 — Answer history isn't saved or stored outside of user range of access (1.60 day exposure).**
+   This ranks high because it will make one of our features useless if it does not work as intended.
 
-3. **Pending team review.** Add the third risk after the team sorts the full register by exposure.
+3. **R6 — People may not find this effective (1.20 day exposure).** 
+   This ranks high because it may affect the lifespan and userbase of the app itself.
 
 ## 3. Change Control
 

@@ -35,7 +35,7 @@ attempt so that I can see what I missed and practice those signs.
 [#115 — Review previous quiz answers from Quiz History](https://github.com/Sunnuke/CS250-PR1/issues/115)
 ## 2. Top Risks
 
-Draft ranking based on the two risks entered so far.
+The top risks are ranked by exposure from the team risk register.
 
 1. **R3 — Quiz storage could store in wrong order due to randomization order current code (2.00 day exposure).**
    This ranks highly because it may break the usage of one of our features.
@@ -45,6 +45,9 @@ Draft ranking based on the two risks entered so far.
 
 3. **R6 — People may not find this effective (1.20 day exposure).** 
    This ranks high because it may affect the lifespan and userbase of the app itself.
+
+4. **R7 - Shared history format may not be coordinated between teammates (1.20 day exposure).**
+   This could cause integration problems between the answer saving logic, review page, and tests.
 
 ## 3. Change Control
 
@@ -62,5 +65,6 @@ issue and update the risk register.
 | Work to finish by Dec. 10 | Owner |
 | --- | --- |
 | Save selected answers with each completed attempt | TBD |
-| Build the review screen and link it from Quiz History | TBD |
+| Build the review screen and link it from Quiz History | Debora Velazquez |
 | Complete two quizzes with different answers and verify that each Quiz History entry shows only its own answers | Grant Phillips |
+| Check older history entries and verify that attempts without saved answers display a clear message | Debora Velazquez |

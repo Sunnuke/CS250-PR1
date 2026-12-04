@@ -9,10 +9,13 @@ Team members: Grant Phillips, Asher Plotsky, Debora Velazquez, and Moises Cortes
 | GP-03 — Request more questions than the library contains | Code bug | [#90](https://github.com/Sunnuke/CS250-PR1/issues/90) | [Team rating] | [Team rating] | Grant Phillips | Fix tested on branch. Update after merge. |
 | MC-03 — Confirm before finishing the quiz | Code bug | [#99](https://github.com/Sunnuke/CS250-PR1/issues/99) | [Team rating] | [Team rating] | Grant Phillips | Fix tested on branch. Update after merge. |
 | [Add each other failing test] | [Code bug, Test bug, or Missing feature] | [Issue link or N/A] | [Low, Medium, or High] | [Low, Medium, or High] | [One owner] | [Actual status] |
+| DV-01 — Quiz history displays saved score | Code bug | [#100](https://github.com/Sunnuke/CS250-PR1/issues/100) | High | High | Debora Velazquez | Fixed in PR #120; waiting for approval/merge |
+| DV-05 — Empty quiz history displays a message | Code bug | [#104](https://github.com/Sunnuke/CS250-PR1/issues/104) | Low | Medium | Debora Velazquez | Fixed in PR #120; waiting for approval/merge |
 
 ## 2. Regression Log
 
 -List Regression if there was regressions if not, write "No regressions found"
+No regressions found. The full test suite was run after the merged fixes on 11/22-12/03. All existing tests passed, and the quiz history flow was checked with an empty history, one saved attempt, and multiple saved attempts.
 
 ## 3. Final Test Run
 

@@ -1,22 +1,52 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>ASLingo Homepage</title>
-    <link rel="stylesheet" href="style.css">
+    <title>ASLingo Quiz History</title>
+    <link rel="stylesheet" href="../CSS/style.css">
   </head>
 
   <body>
     <h1>
-      <img src="./ASLingoLogo.png" width="500">
+      <img src="../ASLingoLogo.png" width="500">
     </h1>
-      <b1>
-        ASL (American Sign Language) is a complete visual-spatial language used by primarily deaf or hard of hearing individuals. Mostly used in the United States and English-speaking parts of Canada. Learn Today!
-      </b1>
 
-      <div class="buttons">
-        <a href="quiz.html"><button>Start Quiz</button></a>
-        <a href="history.html"><button>View Quiz History</button></a>
-      </div>
+    <h2>Quiz History</h2>
 
+    <div id="history"></div>
+
+    <div class="buttons">
+      <a href="quiz.html">
+        <button>Start Quiz</button>
+      </a>
+
+      <a href="../index.html">
+        <button>Home</button>
+      </a>
+    </div>
+
+    <script>
+      const historyContainer = document.getElementById("history");
+
+      const savedHistory =
+        JSON.parse(localStorage.getItem("quizHistory") || "[]");
+
+      if (savedHistory.length === 0) {
+        historyContainer.textContent =
+          "No quiz history is available yet.";
+      } else {
+        const historyList = document.createElement("ol");
+
+        savedHistory.forEach((score, index) => {
+          const historyItem = document.createElement("li");
+
+          historyItem.textContent =
+            `Quiz ${index + 1}: ${score}%`;
+
+          historyList.appendChild(historyItem);
+        });
+
+        historyContainer.appendChild(historyList);
+      }
+    </script>
   </body>
 </html>

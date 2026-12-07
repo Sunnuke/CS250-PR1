@@ -1,4 +1,5 @@
 Mc-02 answer only appears in the top left
+https://github.com/Sunnuke/CS250-PR1/issues/97
 1. run live server [pass] loads normally
 2. run application [pass] runs normally
 3. start quiz [pass] starts up without issues
@@ -28,10 +29,12 @@ after bug fixes:
 <img width="1920" height="1080" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/f158175d-305a-4bac-8642-f01ecc3b3c5c" />
 
 bug fix two MC 01 Answers remain static and do not move from each box
+https://github.com/Sunnuke/CS250-PR1/issues/97
+
 
 
 both bugs are closely tied, the first fix mc 02 solved this one when we randomized
-the consts and now they are placed in each box at random which also solves this
+the const's and now they are placed in each box at random which also solves this
 issue.
 
 the same tests were used as above. 
@@ -43,3 +46,4 @@ select any option
 observe each question check for randomization
 
 no changes were needed for this bug
+ai disclosure: Ai and looking at my team mates set up was used to frame my document, written portions were significantly changed and used my own words. 

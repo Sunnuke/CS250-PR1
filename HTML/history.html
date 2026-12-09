@@ -36,11 +36,28 @@
       } else {
         const historyList = document.createElement("ol");
 
-        savedHistory.forEach((score, index) => {
+        savedHistory.forEach((attempt, index) => {
           const historyItem = document.createElement("li");
 
-          historyItem.textContent =
-            `Quiz ${index + 1}: ${score}%`;
+          if (typeof attempt === "number") {
+            historyItem.textContent =
+              `Quiz ${index + 1}: ${attempt}% — no answers were saved`;
+          } else {
+            const details = document.createElement("details");
+            const summary = document.createElement("summary");
+            summary.textContent = `Quiz ${index + 1}: ${attempt.score}%`;
+            details.appendChild(summary);
+
+            const questions = document.createElement("ol");
+            attempt.questions.forEach((question) => {
+              const row = document.createElement("li");
+              row.textContent = `Your answer: ${question.selected ?? "Unanswered"} | Correct answer: ${question.correct}`;
+              questions.appendChild(row);
+            });
+
+            details.appendChild(questions);
+            historyItem.appendChild(details);
+          }
 
           historyList.appendChild(historyItem);
         });

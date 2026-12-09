@@ -30,6 +30,7 @@
         import { ASLSignsLibrary } from "../JAVASCRIPT/aslingo.js";
       
         const quiz = new Quiz(1, 5);
+        const selectedAnswers = [];
         let currentQuestionIndex = 0;
         let question = quiz.getQuizQuestions[currentQuestionIndex];
       
@@ -78,6 +79,8 @@
       answerButtons.forEach(function(button) {
         button.onclick = function() {
           const selectedAnswer = button.textContent;
+          // Keep the selected answer at the same index as its quiz question.
+          selectedAnswers[currentQuestionIndex] = selectedAnswer;
           const isCorrect = selectedAnswer == question.getAnswer;
           //prevent double tapping answers
           answerButtons.forEach(btn => btn.disabled = true);
@@ -104,8 +107,14 @@
             quiz.finalGrade();
         
             var history = JSON.parse(localStorage.getItem("quizHistory")) || [];
-        
-            history.push(quiz.getResult);
+            // Save the score and answers together so each attempt can be reviewed later.
+            history.push({
+              score: quiz.getResult,
+              questions: quiz.getQuizQuestions.map((item, index) => ({
+                selected: selectedAnswers[index] ?? null,
+                correct: item.getAnswer,
+              })),
+            });
         
             localStorage.setItem("quizHistory", JSON.stringify(history));
         

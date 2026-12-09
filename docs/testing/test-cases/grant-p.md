@@ -11,6 +11,8 @@
 | GP-02 | Unit | REQ-GP-02 | Fail |
 | GP-03 | Boundary Value | REQ-GP-03, NFR-GP-01 | Fail |
 | GP-04 | Acceptance | G-GP-01 | Fail |
+| GP-05 | Manual acceptance | PR5 AC2 | Fail before, pass after |
+| GP-06 | Manual acceptance | PR5 AC3 | Fail before, pass after |
 
 ---
 
@@ -95,3 +97,59 @@
 > **Status:** Fail
 > **Severity:** Major
 > **V or V:** Validation
+
+## GP-05 — Show my answers (AC2)
+
+1. Finish a quiz with at least one wrong answer.
+2. Open that quiz in Quiz History.
+
+**Expected**  
+I can see my selected answer and the correct answer for each question.
+
+**Before**  
+Quiz 1 showed a score of 80%. No answer details were available.
+
+**After**  
+Quiz 1 showed a score of 80% and displayed these answers:
+
+| Question | Your answer | Correct answer |
+| --- | --- | --- |
+| 1 | Nice to meet you | Nice to meet you |
+| 2 | Happy | Happy |
+| 3 | Yes | Yes |
+| 4 | Help you | Help you |
+| 5 | Help you | I love you! |
+
+## GP-06 — Keep quizzes separate (AC3)
+
+1. Finish two quizzes and choose different answers.
+2. Open both quizzes in Quiz History.
+
+**Expected**  
+Each quiz shows only the answers I chose in that attempt.
+
+**Before**  
+Quiz 1 and Quiz 2 each showed a score of 80%. Neither attempt showed answer details.
+
+**After**  
+Both quizzes showed a score of 80%, and each displayed its own answers.
+
+**Quiz 1**
+
+| Question | Your answer | Correct answer |
+| --- | --- | --- |
+| 1 | Nice to meet you | Nice to meet you |
+| 2 | Happy | Happy |
+| 3 | Yes | Yes |
+| 4 | Help you | Help you |
+| 5 | Help you | I love you! |
+
+**Quiz 2**
+
+| Question | Your answer | Correct answer |
+| --- | --- | --- |
+| 1 | I love you! | I love you! |
+| 2 | Good Morning | Good Morning |
+| 3 | Nice to meet you | Nice to meet you |
+| 4 | See you later | See you later |
+| 5 | Nice to meet you | Thank You |

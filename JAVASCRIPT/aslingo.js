@@ -17,7 +17,7 @@ export const ASLSignsLibrary = [
         id: 1,
         word: "Thank You",
         sources: [
-            "https://www.youtube.com/watch?v=IvRwNLNR4_w"
+            "../JAVASCRIPT/Videos/ThankYou.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["Thank You"]
@@ -27,7 +27,7 @@ export const ASLSignsLibrary = [
         id: 2,
         word: "Nice to meet you",
         sources: [
-            "https://www.youtube.com/watch?v=F7Wjb_AIvMA"
+            "../JAVASCRIPT/Videos/NiceToMeetYou.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["Nice to meet you"]
@@ -37,7 +37,7 @@ export const ASLSignsLibrary = [
         id: 3,
         word: "Hello",
         sources: [
-            "https://www.youtube.com/watch?v=FVjpLa8GqeM"
+            "../JAVASCRIPT/Videos/Hello.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["Hello"]
@@ -47,7 +47,7 @@ export const ASLSignsLibrary = [
         id: 4,
         word: "I love you!",
         sources: [
-            "https://www.youtube.com/watch?v=rwBDGMQmmXk"
+            "../JAVASCRIPT/Videos/ILoveYou.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["I love you!"]
@@ -57,7 +57,7 @@ export const ASLSignsLibrary = [
         id: 5,
         word: "Good Morning",
         sources: [
-            "https://www.youtube.com/watch?v=HWTOUetDsOk"
+            "../JAVASCRIPT/Videos/GoodMorning.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["Good Morning"]
@@ -67,7 +67,7 @@ export const ASLSignsLibrary = [
         id: 6,
         word: "Happy",
         sources: [
-            "https://www.youtube.com/watch?v=N5GLqFNS3Uo"
+            "../JAVASCRIPT/Videos/Happy.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["Happy"]
@@ -77,7 +77,7 @@ export const ASLSignsLibrary = [
         id: 7,
         word: "Help you",
         sources: [
-            "https://www.youtube.com/watch?v=JBlD9-AsQtM"
+            "../JAVASCRIPT/Videos/HelpYou.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["Help you"]
@@ -87,7 +87,7 @@ export const ASLSignsLibrary = [
         id: 8,
         word: "Yes",
         sources: [
-            "https://www.youtube.com/watch?v=0usayvOXzHo"
+            "../JAVASCRIPT/Videos/Yes.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["Yes"]
@@ -97,7 +97,7 @@ export const ASLSignsLibrary = [
         id: 9,
         word: "See you later",
         sources: [
-            "https://www.youtube.com/watch?v=3n81DT4NTOw"
+            "../JAVASCRIPT/Videos/SeeYouLater.mp4"
         ],
         questions: ["Please watch the following video, then select the best answer that describes what is being signed?"],
         answers: ["See you later"]

@@ -8,7 +8,7 @@ I worked on the Quiz History portion of [Issue #115](https://github.com/Sunnuke/
 
 - [PR #120 — Fix Quiz History display and empty state](https://github.com/Sunnuke/CS250-PR1/pull/120)
 - [PR #121 — PR5 documentation and risk planning](https://github.com/Sunnuke/CS250-PR1/pull/121)
-- Final sprint PR: Add the actual link after opening the pull request.
+- Final sprint PR: https://github.com/Sunnuke/CS250-PR1/pull/129
 
 
 ## 3. My Tests

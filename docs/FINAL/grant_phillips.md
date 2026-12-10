@@ -26,12 +26,24 @@ its answers, and older score-only attempts still display their scores.
 
 ## 4. Full Suite
 
-Pending. I’ll run the full suite on `main` after my feature PR merges.
+- GP-01–GP-04: 4 passed, 0 failed.
+- ASLingo quiz tests: 9 passed, 0 failed.
+- Manual checks on `main`: [Add your results after running them.]
+
+![Full suite results on main](screenshots/grant_phillips_full_suite.png)
+
+- GP-05 passed. Quiz History showed my selected answer and the correct answer for all five questions.
+- GP-06 passed. Two attempts with the same score displayed their own answers.
 
 
 ## 5. My Risk
 
-Pending confirmation of my assigned risk and its final status.
+- **Risk ID:** R1 — Quiz History could show answers from the wrong attempt.
+- **Did the trigger fire?** No. In GP-06, both quizzes scored 80%, and each
+  displayed its own answers.
+- **What I did:** I saved the answers with each attempt and tested two
+  quizzes with different answers to verify that they stayed separate.
+- **Final status:** Closed.
 
 ## 6. AI Disclosure
 

@@ -12,7 +12,7 @@
 
     <b id="score">Correct: 0</b>
 
-    <iframe id="video" width="500" height="300"></iframe>
+    <video id="video" width="500" height="300" controls></video>
 
     <p id="question"></p>
 
@@ -45,7 +45,7 @@
         function displayQuestion() {
             document.getElementById("question").textContent = question.getQuestionText;
             document.getElementById("video").src = 
-                ASLSignsLibrary[question.getId - 1].sources[0].replace("watch?v=", "embed/");
+                ASLSignsLibrary[question.getId - 1].sources[0];
           //replaces old code with ranomizer and array using same consts
           for(let i = 0; i < answerButtons.length; i++) {
             answerButtons[i].textContent = question.getAnswerSelection[i];

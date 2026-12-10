@@ -2,10 +2,10 @@
 A learning website designed to teach users American Sign Language (ASL). The website aims to teach users through quizzes and lesson modules.
 
 ## **Team Members**
-- **Javier Rivera**
-- **Trystan McCutcheon**
-- **Utsav Ray**
-- **Amber Rama**
+- **Asher Plotsky**
+- **Grant Phillips**
+- **Moises Cortes**
+- **Debora Velazquez**
 
 
 FRESH FROM CLONE?
@@ -33,6 +33,6 @@ Practices
 - This project is a website with the backend programed within the repository. Everything can be cloned into most IDEs and does not require any further installations for the base model given currently.
 
 TESTING/WHAT TO SEE WHEN IT WORKS
-- Run the HTML index.html file using your default browser in Visual Studios this can only be Microsoft Edge or Chrome
-- Youtube Videos do not load if it's ran locally so if you want to see the videos embedded in your test you will need to run using Live Stream on VS code or run off a server
-- You should see the ASLingo logo along with a start quiz button, this leads into the quiz with the YouTube video and 2x2 grid buttons for answering the question. There is a text label that tracks correct answer amounts.
+- You can run the website through the github pages [link](https://sunnuke.github.io/CS250-PR1/)
+- If you want to run this through VSCode, you will need to download the "Live Server" plugin by Ritwick Dey. Clicking the button in the bottom right of the IDE that says Go Live will open the website in your default browser.
+- You should see the ASLingo logo along with a start quiz button and a quiz history button, clicking start quiz leads into the quiz with the video and 2x2 grid buttons for answering the question. There is a text label that tracks correct answer amounts. Clicking quiz history will show any history that you have saved in your browser.
